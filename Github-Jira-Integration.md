@@ -1,0 +1,3 @@
+[Github Jira Integration](https://github.com/integrations/jira)
+
+We're trying to piece together these legos. We want each piece to work bidirectionally. For now, until we get Azure going we want to lock down our `master` branch and allow commits to be going into feature branches. We don't really want to start checking commit messages until we get the pipeline going so we can check that things build correctly.
