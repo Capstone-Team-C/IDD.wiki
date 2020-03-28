@@ -21,6 +21,10 @@ When the feature is ready to merge do a pull request and send a slack
 message to David Post.
 
 # Creating a dependent Feature Branch
+If the next feature you want to work on does not depend on other unmerged
+branches simply follow the steps from **Creating a Feature Branch**. This
+way merging can go forward in a priority order.
+
 If you have completed a feature and a pull request has not been merged
 and the next feature is dependent upon work that you did on that branch
 you can create a dependent feature branch.
