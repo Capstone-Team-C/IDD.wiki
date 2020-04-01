@@ -28,7 +28,7 @@ list then run the command again without `--dry-run`.
 git remote prune origin
 ```
 
-This makes the branches that were deleted remotely be deleted locally also.
+This deletes the references to the remote branch that are no longer there.
 
 ## Advanced Pruning
 
