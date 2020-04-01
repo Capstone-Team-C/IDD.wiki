@@ -30,10 +30,11 @@ git remote prune origin
 
 This deletes the references to the remote branch that are no longer there.
 
-## Advanced Pruning
+## Removing Remotely Deleted Branches
 
-If you would like to only remove certain branches locally you can do so with
-the `git branch -D` command.
+We have now removed branches and their links to the remote that no longer exist
+but the branch still exists locally. To remove these branches we will need to
+use the `git branch -D` command.
 
 ```
 git branch
@@ -45,4 +46,6 @@ This will first list the branches that you have.
 git branch - D my_feature_branch
 ```
 
-This deletes the branch locally. This does not delete the branch on Github
+This deletes the branch locally. This does not delete the branch on Github. If we have
+already pruned the references for the branches that no longer exist then this deletes
+our local copy as well.
