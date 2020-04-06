@@ -81,6 +81,7 @@ As a manner of style we would like to keep merging down to
 a minimal number of commits in the branch. This can be easily
 done by using `git rebase -i HEAD~<number of commits>` and
 choosing which commits to squash up to the previous commit.
+To count the number of commits in the branch, use `git log`.
 The interface will give an option to edit the commit message
 and the above guidelines should be followed.
 
@@ -93,3 +94,4 @@ commit from a branch and applying it to another. You should
 not need to pick multiple commits to have a single feature
 work. This way we can more easily root cause a regression
 down to a single commit rather than a set of commits.
+
