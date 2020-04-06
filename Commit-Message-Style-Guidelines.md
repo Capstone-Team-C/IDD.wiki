@@ -85,6 +85,11 @@ To count the number of commits in the branch, use `git log`.
 The interface will give an option to edit the commit message
 and the above guidelines should be followed.
 
+TIP: Use a search and replace with confirmation to quickly 
+replace 'pick' with 'squash' by running `:%s/pick/squash/gc`
+and hitting 'y' for yes to replacing for every pick until the
+previous/latest commit you want to pick.
+
 A typical workflow may have many small commits while working
 through a problem, but the final solution can be summed up
 generally in a single commit. A guideline should be that
