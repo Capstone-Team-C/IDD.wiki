@@ -81,14 +81,8 @@ As a manner of style we would like to keep merging down to
 a minimal number of commits in the branch. This can be easily
 done by using `git rebase -i HEAD~<number of commits>` and
 choosing which commits to squash up to the previous commit.
-To count the number of commits in the branch, use `git log`.
 The interface will give an option to edit the commit message
 and the above guidelines should be followed.
-
-TIP: Use a search and replace with confirmation to quickly 
-replace 'pick' with 'squash' by running `:%s/pick/squash/gc`
-and hitting 'y' for yes to replacing for every pick until the
-previous/latest commit you want to pick.
 
 A typical workflow may have many small commits while working
 through a problem, but the final solution can be summed up
