@@ -30,3 +30,4 @@ After you are finished adding files, press enter to save your changes
 
 To un-stage a file, press 'r' and follow the same steps as will staging.
 
+For more info, read [git-scm's guide](https://git-scm.com/book/en/v2/Git-Tools-Interactive-Staging).
