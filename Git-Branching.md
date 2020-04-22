@@ -9,6 +9,8 @@ cd IDD
 
 You can use `git branch` to check that you are on the `develop` branch.
 
+Use `git fetch` to retrieve the latest commits from the remote github repository. Unlike `git pull`, this will not try to merge any changes with your local repository.
+
 # Creating a Feature Branch
 To create a branch from the main `develop` branch:
 ```
