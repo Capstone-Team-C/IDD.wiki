@@ -1,6 +1,6 @@
 Once a feature is done a pull request should be made and David Post
 should be notified via Slack. Pull requests can be made from the 
-Github page under **Pull requests**.
+Github page under **Pull requests**. Be sure to merge any changes with the develop branch prior to opening a pull request.
 
 Also invite others to review the code right away to speed up merging.
 
