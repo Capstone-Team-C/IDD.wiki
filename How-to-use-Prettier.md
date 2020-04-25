@@ -12,3 +12,6 @@ npm install --global prettier
 ## Usage
 `prettier src/ --write`
 would format everything in `src/`
+
+If you want to ensure that a file has only spaces, not mixed tabs and spaces, use the following vim command:
+`:rebase`
