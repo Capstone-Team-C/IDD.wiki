@@ -19,6 +19,15 @@ git branch feature/b1
 git checkout feature/b1
 ```
 
+# Curtis Branch Naming Recommendation
+Per Curtis, a recommended naming convention that encapsulates JIRA issues is as follows:
+```
+`task/cjl/description/JIRA_TICKET_Number`  for a task
+`bug/cjl/description/JIRA_TICKET_Number`  for a bug
+`feature/cjl/description/JIRA_TICKET_Number`  for a story/feature
+Where 'cjl' is the initials of the person working on the branch.
+```
+
 When the feature is ready to merge do a pull request and send a slack
 message to David Post.
 
